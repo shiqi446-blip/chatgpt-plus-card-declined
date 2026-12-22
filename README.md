@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/chatgpt-plus-declined/)）
+
 # ChatGPT Plus 付款被拒怎么办？2026 年 12 月复查：Your card was declined 不告诉你原因，按这 4 项核对，卡里该留多少、哪种付款路径适合你
 
 > 核实日期：2026-12-20（北京时间）。价格、规则以各服务官方页面为准，可能随时调整。
