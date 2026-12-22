@@ -67,7 +67,7 @@ Plus 标价 $20 不含税，结账时按账单地址加销售税或增值税，�
 
 利益相关：本文由 Pink Card 团队整理，Pink Card 和 OpenAI 没有官方关系。
 
-Pink Card 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），不是信用卡、不能透支。运营方 Pink Wallet Technology Inc. 是加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（C100001073），可在 [FINTRAC 官方名录](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 查询；有 [iOS App](https://apps.apple.com/us/app/id6756553472)。在 [pinkcard.cc](https://pinkcard.cc/) 选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱。
+Pink Card 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），不是信用卡、不能透支。运营方 Pink Wallet Technology Inc. 是加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（C100001073），可在 [FINTRAC 官方名录](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 查询；有 [iOS App](https://apps.apple.com/us/app/id6756553472)。在 [pinkcard.cc](https://pinkcard.cc/?s=github&c=gh03) 选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱。
 
 - 费用：开卡费 $10 + 服务费 3%（按「面值 + $10」算）；支付宝（人民币）另加 3% 通道费；月费 $2.50（每月 1 号扣）；每笔扣款 $1（失败也收，失败的每卡每月最多收 3 笔）；续充 $5 + 5%（按「续充额 + $5」算），5–10 分钟内到卡，卡号不变，已绑的订阅不用重绑。
 - 面值：网页预设 $50 / $110 / $220 / $500 / $1000，自定义最低 $50；$110 面值合计 $123.60（不含支付宝 3%）。
@@ -98,7 +98,7 @@ Plus 标价不含税，加税后常见 $21–$24；按当地货币扣的折成�
 **绑卡成功了，续费却失败？**
 绑卡只说明信息校验通过，续费会重新扣款。最常见的是余额不够含税金额，其次是卡已过期或停用。
 
-报错更细的对照（含卡上交易记录里的英文原因）见 [订阅银行卡被拒报错对照](https://pinkcard.cc/ai-tips/card-declined-error-codes/)。
+报错更细的对照（含卡上交易记录里的英文原因）见 [订阅银行卡被拒报错对照](https://pinkcard.cc/ai-tips/card-declined-error-codes/?s=github&c=gh03)。
 
 ---
 <sub>本文由 Pink Card 团队整理维护，信息以各服务官方页面为准，欢迎提 issue 纠错。</sub>
